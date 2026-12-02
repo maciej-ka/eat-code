@@ -2,6 +2,10 @@
 
 cargo build --quiet || exit 1
 
+run() {
+    cat input.txt | target/debug/solution
+}
+
 test() {
     ./target/debug/solution <<< "$2" | diff -u <(echo "$3") - | tail -n +4
     if (( pipestatus[2] )); then
@@ -13,3 +17,4 @@ test() {
 }
 
 test 1 "1 2 3" 3
+run
