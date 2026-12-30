@@ -1,3 +1,5 @@
+// https://codeforces.com/contest/71/submission/404152412
+
 use std::error::Error;
 use std::io::{self, BufRead};
 
