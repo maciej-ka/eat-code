@@ -1,11 +1,10 @@
 // https://codeforces.com/contest/71/submission/404152412
 
-use std::error::Error;
 use std::io::{self, BufRead};
 
-fn main() -> Result<(), Box<dyn Error>> {
+fn main() {
     let mut lines = io::stdin().lock().lines();
-    let n: usize = lines.next().unwrap()?.parse()?;
+    let n: usize = lines.next().unwrap().unwrap().parse().unwrap();
 
     for word in lines.take(n) {
         let word = word.unwrap();
@@ -21,6 +20,4 @@ fn main() -> Result<(), Box<dyn Error>> {
             println!("{}", word);
         }
     }
-
-    Ok(())
 }

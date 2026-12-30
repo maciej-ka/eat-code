@@ -1,11 +1,6 @@
-use std::io::{self, Read};
+use std::io;
 
 fn main() {
-    let mut input = String::new();
-    io::stdin().read_to_string(&mut input).unwrap();
-    let nums: Vec<&str> = input
-        .split_ascii_whitespace()
-        .collect();
-
-    println!("{}", nums.len());
+    let input = io::read_to_string(io::stdin()).unwrap();
+    println!("{:?}", input.lines().count());
 }

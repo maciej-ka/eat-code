@@ -16,13 +16,14 @@ test() {
     fi
 }
 
-test 1 \
-"4
+test 1 "\
+4
 word
 localization
 internationalization
 pneumonoultramicroscopicsilicovolcanoconiosis" \
-"word
+"\
+word
 l10n
 i18n
 p43s"
